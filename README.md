@@ -27,5 +27,8 @@ This project provides a fully automated script for installing and configuring Xe
 
 Repository: https://github.com/fsdevcom2000/scripts/tree/main/xeoma-install
 
-Asterisk Extension Manager
+## Asterisk Extension Manager
+
 Interactive Bash script to manage internal PJSIP extensions (1000–1099) in Asterisk with automatic config backups and reloads
+
+Repository: https://github.com/fsdevcom2000/scripts/tree/main/asterisk
