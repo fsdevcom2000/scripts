@@ -1,7 +1,5 @@
 # Asterisk Extension Manager
 
-[English](https://www.google.com/search?q=%23english) | [Русский](https://www.google.com/search?q=%23%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9)
-
 ## English
 
 Interactive Bash script to manage internal PJSIP extensions (`1000–1099`) in Asterisk with automatic config backups and reloads.
